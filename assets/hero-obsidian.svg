@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Guolin Qi (@xinghuoQ) — AI Product Design Engineer</title>
+  <desc id="desc">Obsidian precision engineering banner for Guolin Qi, AI Product Design Engineer focusing on Agent Workbenches, Local-First Tools, and Edge/Spatial AI.</desc>
+  <defs>
+    <radialGradient id="prismGlow" cx="13%" cy="38%" r="42%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#1E3A8A" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0B0E14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="goldGlow" cx="88%" cy="22%" r="34%">
+      <stop offset="0%" stop-color="#E2B76B" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0B0E14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="prismFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="prismFacet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.10"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#232D42"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0.5" y="0.5" width="1199" height="319" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Canvas -->
+    <rect width="1200" height="320" fill="#0B0E14"/>
+    <rect width="1200" height="320" fill="url(#dotGrid)" opacity="0.65"/>
+    <rect width="1200" height="320" fill="url(#prismGlow)"/>
+    <rect width="1200" height="320" fill="url(#goldGlow)"/>
+
+    <!-- Subtle architectural crosshairs & guide rails -->
+    <line x1="0" y1="264" x2="1200" y2="264" stroke="#1E2636" stroke-width="1"/>
+    <line x1="876" y1="0" x2="876" y2="264" stroke="#1A2231" stroke-width="1"/>
+    <line x1="48" y1="36" x2="58" y2="36" stroke="#364461" stroke-width="1.2"/>
+    <line x1="53" y1="31" x2="53" y2="41" stroke="#364461" stroke-width="1.2"/>
+    <line x1="871" y1="264" x2="881" y2="264" stroke="#4D6085" stroke-width="1.2"/>
+    <line x1="876" y1="259" x2="876" y2="269" stroke="#4D6085" stroke-width="1.2"/>
+
+    <!-- Faceted Prism & Orbital Precision Emblem -->
+    <g transform="translate(122, 134)">
+      <circle r="66" fill="none" stroke="#1E293D" stroke-width="1" stroke-dasharray="3 5"/>
+      <ellipse rx="58" ry="22" transform="rotate(-24)" fill="none" stroke="#2D436D" stroke-width="1.2"/>
+      <!-- Octagonal precision frame -->
+      <rect x="-46" y="-46" width="92" height="92" rx="18" fill="#101520" stroke="#24314A" stroke-width="1.2"/>
+      <!-- Faceted gem / optical prism -->
+      <polygon points="0,-31 28,-8 18,29 -18,29 -28,-8" fill="url(#prismFill)" stroke="#60A5FA" stroke-width="1.6" stroke-linejoin="round"/>
+      <polygon points="0,-31 28,-8 0,4 -28,-8" fill="url(#prismFacet)" stroke="#93C5FD" stroke-width="1.1" stroke-linejoin="round"/>
+      <line x1="0" y1="-31" x2="0" y2="29" stroke="#60A5FA" stroke-width="1" opacity="0.65"/>
+      <line x1="-28" y1="-8" x2="18" y2="29" stroke="#60A5FA" stroke-width="0.9" opacity="0.45"/>
+      <line x1="28" y1="-8" x2="-18" y2="29" stroke="#60A5FA" stroke-width="0.9" opacity="0.45"/>
+      <!-- Orbiting signal nodes -->
+      <circle cx="48" cy="-21" r="4" fill="#E2B76B"/>
+      <circle cx="-48" cy="20" r="3.5" fill="#60A5FA"/>
+    </g>
+
+    <!-- Primary Identity Column -->
+    <g transform="translate(226, 0)">
+      <!-- Top mono eyebrow -->
+      <rect x="0" y="54" width="286" height="24" rx="12" fill="#131A27" stroke="#25324B" stroke-width="1"/>
+      <circle cx="14" cy="66" r="3.2" fill="#60A5FA"/>
+      <text x="26" y="70" fill="#9EB7E8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="1.1">AI PRODUCT DESIGN ENGINEER · PDE</text>
+
+      <!-- Name & handle -->
+      <text x="0" y="132" fill="#F4F7FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.8">Guolin Qi</text>
+      <text x="218" y="131" fill="#60A5FA" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="22" font-weight="500">@xinghuoQ</text>
+
+      <!-- English positioning -->
+      <text x="0" y="174" fill="#C4CEDF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="17.5" font-weight="400">Agent Workbenches · Local-First Tools · Edge &amp; Spatial AI</text>
+
+      <!-- Subtle Chinese tagline -->
+      <text x="0" y="206" fill="#7D8CA6" font-family="'Microsoft YaHei', 'PingFang SC', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="400">从 0 到 1 定义并交付高质感 AI 原生产品 · 曜石精密界面 × 端侧硬件实战</text>
+    </g>
+
+    <!-- Right Specification Panel -->
+    <g transform="translate(906, 48)">
+      <text x="0" y="14" fill="#677692" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4">SHIPPED DOMAINS</text>
+
+      <!-- Row 1 -->
+      <rect x="0" y="28" width="256" height="48" rx="10" fill="#101520" stroke="#1E283B" stroke-width="1"/>
+      <text x="14" y="47" fill="#60A5FA" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">01 / LOCAL-FIRST</text>
+      <text x="14" y="65" fill="#DCE4F2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500">MoonOrbit · MediPouch PWA</text>
+
+      <!-- Row 2 -->
+      <rect x="0" y="86" width="256" height="48" rx="10" fill="#101520" stroke="#1E283B" stroke-width="1"/>
+      <text x="14" y="105" fill="#E2B76B" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">02 / AGENT &amp; GEN-UI</text>
+      <text x="14" y="123" fill="#DCE4F2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500">Kanshan Flow · Obsidian UI</text>
+
+      <!-- Row 3 -->
+      <rect x="0" y="144" width="256" height="48" rx="10" fill="#101520" stroke="#1E283B" stroke-width="1"/>
+      <text x="14" y="163" fill="#34D399" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">03 / SPATIAL &amp; EDGE</text>
+      <text x="14" y="181" fill="#DCE4F2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500">Rokid AR · UGREEN NAS Skills</text>
+    </g>
+
+    <!-- Bottom Precision Status Rail -->
+    <g transform="translate(48, 296)">
+      <text x="0" y="0" fill="#667590" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="0.9">OBS-PRECISION // SHENZHEN · CLASS OF 2028</text>
+      <g transform="translate(808, -4)">
+        <circle cx="0" cy="0" r="4" fill="#34D399"/>
+        <circle cx="0" cy="0" r="8" fill="#34D399" opacity="0.18"/>
+        <text x="16" y="4" fill="#A9B7CF" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="0.6">OPEN TO 2027 SUMMER AI PDE INTERNSHIPS</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Outer Crisp Frame -->
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="20" fill="none" stroke="#222C3F" stroke-width="1.5"/>
+</svg>
