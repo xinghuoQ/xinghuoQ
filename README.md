@@ -12,8 +12,6 @@
   &nbsp;·&nbsp;
   <a href="https://ywfjmib6p2v5.aiworks.site">Kanshan Flow Live ↗</a>
   &nbsp;·&nbsp;
-  <a href="https://xinghuoq.github.io/fitmirror/">FitMirror 3D ↗</a>
-  &nbsp;·&nbsp;
   <a href="mailto:2259584827@qq.com">Email</a>
 </p>
 
@@ -35,7 +33,6 @@ I take AI-native products from **0 → 1** — combining opinionated UI systems,
 | **[MoonOrbit · 月轨](https://github.com/xinghuoQ/MoonOrbit)** | Local-first bi-directional Markdown editor & live knowledge graph engine | `MoonBit 1.0` · `JS & Wasm-GC` · **CommonMark 652/652 (100%)** · 327 tests · 0 npm deps · *2026 MoonBit Hackathon Selected* | [Live ↗](https://xinghuoq.github.io/MoonOrbit/) · [Repo](https://github.com/xinghuoQ/MoonOrbit) |
 | **[MediPouch · 家医袋](https://github.com/xinghuoQ/medipouch)** | Local-first family medical folder & active-ingredient medication reconciliation before clinic visits | `React` · `TypeScript` · `IndexedDB` · `PWA` · Offline-first privacy architecture · 1-click clinic summary export | [Live ↗](https://37owa3x8i73ezqh4frx.traesite.cn) · [Repo](https://github.com/xinghuoQ/medipouch) |
 | **[Kanshan Flow · 看山流图](https://github.com/xinghuoQ/kanshan-flow)** | AI decision canvas with 4-way RAG, SSE streaming nodes, and anti-sycophancy stress-testing | `Next.js 15` · `React 19` · `React Flow` · `SSE` · Zhihu OAuth + Obsidian JSON Canvas export · *Zhihu Hackathon S3* | [Live ↗](https://ywfjmib6p2v5.aiworks.site) · [Repo](https://github.com/xinghuoQ/kanshan-flow) |
-| **[FitMirror · 虚拟试穿](https://github.com/xinghuoQ/fitmirror)** | Zero-server 3D virtual try-on wardrobe with photo cropping & 360° interactive preview | `Three.js` · `Canvas API` · `ES Modules` · Pure frontend (`GitHub Pages`) | [Live ↗](https://xinghuoq.github.io/fitmirror/) · [Repo](https://github.com/xinghuoQ/fitmirror) |
 
 <details open>
 <summary><strong>Product Visuals · MoonOrbit &amp; MediPouch</strong></summary>
