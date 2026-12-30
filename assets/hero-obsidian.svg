@@ -83,18 +83,18 @@
 
       <!-- Row 1 -->
       <rect x="0" y="28" width="256" height="48" rx="10" fill="#101520" stroke="#1E283B" stroke-width="1"/>
-      <text x="14" y="47" fill="#60A5FA" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">01 / LOCAL-FIRST</text>
-      <text x="14" y="65" fill="#DCE4F2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500">MoonOrbit · MediPouch PWA</text>
+      <text x="14" y="47" fill="#E2B76B" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">01 / SPATIAL &amp; 3DGS</text>
+      <text x="14" y="65" fill="#DCE4F2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500">FitMirror Atelier · Rokid AR</text>
 
       <!-- Row 2 -->
       <rect x="0" y="86" width="256" height="48" rx="10" fill="#101520" stroke="#1E283B" stroke-width="1"/>
-      <text x="14" y="105" fill="#E2B76B" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">02 / AGENT &amp; GEN-UI</text>
-      <text x="14" y="123" fill="#DCE4F2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500">Kanshan Flow · Obsidian UI</text>
+      <text x="14" y="105" fill="#60A5FA" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">02 / LOCAL-FIRST</text>
+      <text x="14" y="123" fill="#DCE4F2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500">MoonOrbit · MediPouch PWA</text>
 
       <!-- Row 3 -->
       <rect x="0" y="144" width="256" height="48" rx="10" fill="#101520" stroke="#1E283B" stroke-width="1"/>
-      <text x="14" y="163" fill="#34D399" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">03 / SPATIAL &amp; EDGE</text>
-      <text x="14" y="181" fill="#DCE4F2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500">Rokid AR · UGREEN NAS Skills</text>
+      <text x="14" y="163" fill="#34D399" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="600">03 / AGENT &amp; EDGE</text>
+      <text x="14" y="181" fill="#DCE4F2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500">Kanshan Flow · UGREEN NAS</text>
     </g>
 
     <!-- Bottom Precision Status Rail -->

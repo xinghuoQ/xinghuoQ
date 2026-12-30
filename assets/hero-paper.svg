@@ -80,16 +80,16 @@
       <text x="0" y="14" fill="#7A8496" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4">SHIPPED DOMAINS</text>
 
       <rect x="0" y="28" width="256" height="48" rx="10" fill="#FFFFFF" stroke="#E2DDD2" stroke-width="1"/>
-      <text x="14" y="47" fill="#2558D4" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">01 / LOCAL-FIRST</text>
-      <text x="14" y="65" fill="#1A2232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500">MoonOrbit · MediPouch PWA</text>
+      <text x="14" y="47" fill="#A47019" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">01 / SPATIAL &amp; 3DGS</text>
+      <text x="14" y="65" fill="#1A2232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500">FitMirror Atelier · Rokid AR</text>
 
       <rect x="0" y="86" width="256" height="48" rx="10" fill="#FFFFFF" stroke="#E2DDD2" stroke-width="1"/>
-      <text x="14" y="105" fill="#A47019" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">02 / AGENT &amp; GEN-UI</text>
-      <text x="14" y="123" fill="#1A2232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500">Kanshan Flow · Obsidian UI</text>
+      <text x="14" y="105" fill="#2558D4" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">02 / LOCAL-FIRST</text>
+      <text x="14" y="123" fill="#1A2232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500">MoonOrbit · MediPouch PWA</text>
 
       <rect x="0" y="144" width="256" height="48" rx="10" fill="#FFFFFF" stroke="#E2DDD2" stroke-width="1"/>
-      <text x="14" y="163" fill="#059669" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">03 / SPATIAL &amp; EDGE</text>
-      <text x="14" y="181" fill="#1A2232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500">Rokid AR · UGREEN NAS Skills</text>
+      <text x="14" y="163" fill="#059669" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700">03 / AGENT &amp; EDGE</text>
+      <text x="14" y="181" fill="#1A2232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500">Kanshan Flow · UGREEN NAS</text>
     </g>
 
     <!-- Bottom Precision Status Rail -->

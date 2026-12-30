@@ -6,6 +6,8 @@
 </p>
 
 <p align="center">
+  <a href="https://xinghuoq.github.io/fitmirror/">FitMirror Atelier ↗</a>
+  &nbsp;·&nbsp;
   <a href="https://xinghuoq.github.io/MoonOrbit/">MoonOrbit Live ↗</a>
   &nbsp;·&nbsp;
   <a href="https://37owa3x8i73ezqh4frx.traesite.cn">MediPouch Live ↗</a>
@@ -30,13 +32,20 @@ I take AI-native products from **0 → 1** — combining opinionated UI systems,
 
 | Project | What It Solves | Stack & Engineering Proof | Links |
 | :--- | :--- | :--- | :--- |
+| **[FitMirror Atelier](https://github.com/xinghuoQ/fitmirror)** | Browser-native virtual try-on & digital wardrobe studio: 360° dynamic mirror, WebGL 3DGS splats, 3D laser body sizing, local CIE-Lab cutout & A/B split compare | `React` · `TypeScript` · `Three.js` · `WebGL 3DGS` · **112 KB gzip initial load** · **59/59 tests (91.9% cov)** · Open-Core Compute Protocol v1 & Colab T4 backend | [Live ↗](https://xinghuoq.github.io/fitmirror/) · [Repo](https://github.com/xinghuoQ/fitmirror) |
 | **[MoonOrbit · 月轨](https://github.com/xinghuoQ/MoonOrbit)** | Local-first bi-directional Markdown editor & live knowledge graph engine | `MoonBit 1.0` · `JS & Wasm-GC` · **CommonMark 652/652 (100%)** · 327 tests · 0 npm deps · *2026 MoonBit Hackathon Selected* | [Live ↗](https://xinghuoq.github.io/MoonOrbit/) · [Repo](https://github.com/xinghuoQ/MoonOrbit) |
 | **[MediPouch · 家医袋](https://github.com/xinghuoQ/medipouch)** | Local-first family medical folder & active-ingredient medication reconciliation before clinic visits | `React` · `TypeScript` · `IndexedDB` · `PWA` · Offline-first privacy architecture · 1-click clinic summary export | [Live ↗](https://37owa3x8i73ezqh4frx.traesite.cn) · [Repo](https://github.com/xinghuoQ/medipouch) |
 | **[Kanshan Flow · 看山流图](https://github.com/xinghuoQ/kanshan-flow)** | AI decision canvas with 4-way RAG, SSE streaming nodes, and anti-sycophancy stress-testing | `Next.js 15` · `React 19` · `React Flow` · `SSE` · Zhihu OAuth + Obsidian JSON Canvas export · *Zhihu Hackathon S3* | [Live ↗](https://ywfjmib6p2v5.aiworks.site) · [Repo](https://github.com/xinghuoQ/kanshan-flow) |
 
 <details open>
-<summary><strong>Product Visuals · MoonOrbit &amp; MediPouch</strong></summary>
+<summary><strong>Product Visuals · FitMirror Atelier, MoonOrbit &amp; MediPouch</strong></summary>
 <br/>
+
+<p align="center">
+  <a href="https://github.com/xinghuoQ/fitmirror">
+    <img src="https://raw.githubusercontent.com/xinghuoQ/fitmirror/main/docs/images/fitmirror.png" width="100%" alt="FitMirror Atelier — Browser-native 360° virtual try-on & WebGL 3DGS studio">
+  </a>
+</p>
 
 <p align="center">
   <a href="https://github.com/xinghuoQ/MoonOrbit">
@@ -76,9 +85,9 @@ I take AI-native products from **0 → 1** — combining opinionated UI systems,
 
 ### Now
 
+- Iterating on **FitMirror Atelier** — expanding its Open-Core Compute Protocol v1, Catalog Manifest adapters & browser-native 3DGS studio
 - Building **SplatStage** on official **Rokid AR** hardware for Spatial Joy 2026
-- Evolving **MoonOrbit** and **Kanshan Flow** from hackathon sprints into long-term iterated releases
-- Turning my **Obsidian Precision Workbench** spec into an open-source **Agent-Ready Design System (`DESIGN.md` + Generative UI Kit)**
+- Evolving **MoonOrbit** and **Kanshan Flow** into long-term iterated releases, and packaging my **Obsidian Precision Workbench** spec into an Agent-Ready Design System (`DESIGN.md` + Generative UI Kit)
 
 ---
 
